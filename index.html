@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gradient</title>
+    <style>
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #f2f2f2;
+        font-family: Arial, sans-serif;
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+        align-items: center;
+      }
+
+      .box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        font-size: 18px;
+        color: white;
+        text-align: center;
+      }
+
+      .satu {
+        width: 260px;
+        height: 120px;
+        background: linear-gradient(to right, red, orange);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+      }
+
+      .dua {
+        width: 160px;
+        height: 160px;
+        background: repeating-linear-gradient(
+          45deg,
+          blue,
+          blue 15px,
+          cyan 15px,
+          cyan 30px
+        );
+      }
+
+      .tiga {
+        width: 220px;
+        height: 120px;
+        background: radial-gradient(circle, purple, pink);
+        border-radius: 50%;
+      }
+
+      .empat {
+        width: 150px;
+        height: 150px;
+        background: linear-gradient(to right, green, lime);
+        transform: rotate(45deg);
+        margin-top: 30px;
+      }
+
+      .empat span {
+        transform: rotate(-45deg);
+        display: block;
+        font-size: 22px;
+        font-weight: 900;
+        color: #ffffff;
+        letter-spacing: 1px;
+        text-shadow: 
+        -2px -2px 0 #4b1c6b, 
+        2px -2px 0 #4b1c6b, 
+        -2px 2px 0 #4b1c6b,
+        2px 2px 0 #4b1c6b, 
+        4px 4px 0 #7b2cbf,
+        6px 6px 12px rgba(123, 44, 191, 0.9),
+        0 0 16px rgba(200, 120, 255, 0.9), 
+        0 0 28px rgba(200, 120, 255, 0.7);
+      }
+
+      .lima {
+        width: 180px;
+        height: 180px;
+        background: linear-gradient(to bottom, black, gray);
+        margin-top: 30px;
+        clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 2.5);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box satu">Linear Gradient</div>
+
+      <div class="box dua">Repeat Gradient</div>
+
+      <div class="box tiga">Radial Gradient</div>
+
+      <div class="box empat">
+        <span>Text Shadow</span>
+      </div>
+
+      <div class="box lima">Box Shadow</div>
+    </div>
+  </body>
+</html>
